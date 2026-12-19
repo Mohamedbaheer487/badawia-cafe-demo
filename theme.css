@@ -1,0 +1,51 @@
+/* Badawia Café - Bedouin night: ember brown, saffron, textile red */
+:root{--bg:#1a0d0a;--bg2:#221210;--card:#2a1712;--line:rgba(240,167,58,.13);--line2:rgba(240,167,58,.35);--tx:#f6e8d6;--tx2:#e2cbb0;--mut:#b09a86;--acc:#f0a73a;--acc2:#ffc76a;--accTx:#1a0d0a;--btn:linear-gradient(180deg,#ffc76a,#e8902a);--in:#150a08;--glow:rgba(240,120,40,.14);--disp:'DM Serif Display',serif;--dispAr:'Lalezar',var(--ar);--dispW:400;--r:18px}
+h1,h2{letter-spacing:0}
+html[lang=en] h1,html[lang=en] h2{font-weight:400}
+.hero h1{font-size:clamp(42px,5.4vw,80px);line-height:1.15}
+.hero:before{background:radial-gradient(50% 60% at 75% 45%,rgba(240,120,40,.18),transparent 70%),radial-gradient(40% 40% at 15% 85%,rgba(190,40,40,.12),transparent 70%)}
+.stripe,.marquee{position:relative}
+.marquee{background:repeating-linear-gradient(90deg,#7a1e1a 0 18px,#1a0d0a 18px 22px,#c9761f 22px 30px,#1a0d0a 30px 34px,#2b5c4e 34px 44px,#1a0d0a 44px 48px);border:0;padding:4px 0}
+.marquee .mq{background:#1a0d0a;padding:14px 0}
+.mq div{font-family:var(--disp);letter-spacing:.06em;color:var(--acc2);text-transform:none;font-size:18px}
+.reel{border-radius:14px;border:3px solid #7a1e1a;outline:1px solid var(--line2);outline-offset:4px}
+.reel.r2{border-color:#c9761f}
+.kick{color:var(--acc2)}
+.kick:before{content:"◆◇◆";width:auto;height:auto;background:none;font-size:9px;letter-spacing:2px;color:#c94a2a}
+.sv-panel{background:linear-gradient(160deg,#311a14,#221210);border-color:var(--line2)}
+.why-c{background:linear-gradient(180deg,#2a1712,#221210);border-top:4px solid #7a1e1a}
+.why-c:nth-child(2){border-top-color:#c9761f}.why-c:nth-child(3){border-top-color:#2b5c4e}
+.rv{background:#2a1712}
+.wall figure{border-radius:10px}
+/* menu */
+.mn-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr .9fr;gap:22px;align-items:start}
+.mn-menu{background:var(--card);border:1px solid var(--line2);border-radius:22px;padding:18px}
+.mn-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.mn-tabs button{display:flex;gap:8px;justify-content:center;align-items:center;padding:12px;border-radius:14px;border:1px solid var(--line);color:var(--tx2);font-weight:600}
+.mn-tabs button i{font-style:normal;color:var(--acc)}
+.mn-tabs button.on{background:var(--acc);color:var(--accTx);border-color:var(--acc)}
+.mn-tabs button.on i{color:var(--accTx)}
+.mn-items{display:grid;gap:8px}
+.mn-it{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-radius:14px;border:1px dashed var(--line2);font-size:17px;text-align:start;transition:.15s}
+.mn-it:hover{background:rgba(240,167,58,.06)}
+.mn-it i{font-style:normal;min-width:44px;height:32px;border-radius:999px;display:grid;place-items:center;border:1px solid var(--line2);color:var(--acc2);font-family:var(--en);font-weight:700}
+.mn-it.on{border-style:solid;border-color:var(--acc)}
+.mn-it.on i{background:var(--acc);color:var(--accTx)}
+.mn-side{position:sticky;top:96px;background:#f6e8d6;color:#1a0d0a;border-radius:22px;padding:22px;display:grid;gap:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.mn-side label{color:#6b4a36}
+.mn-side input,.mn-side select{background:#fff;color:#1a0d0a;border-color:rgba(26,13,10,.15)}
+.mn-side h3{display:flex;justify-content:space-between;font-family:var(--dispAr);font-weight:400;font-size:24px}
+html[lang=en] .mn-side h3{font-family:var(--disp)}
+.mn-side h3 b{font:700 16px var(--en);background:#7a1e1a;color:#fff;border-radius:999px;min-width:30px;height:30px;display:grid;place-items:center}
+.mn-qr{display:flex;align-items:center;gap:14px;padding-bottom:12px;border-bottom:1px dashed rgba(26,13,10,.2)}
+.mn-qr small{color:#6b4a36;font-size:13px}
+.mn-tray{list-style:none;display:grid;gap:6px;max-height:240px;overflow:auto}
+.mn-tray li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid rgba(26,13,10,.08)}
+.mn-tray li.e{color:#8b6e5a;justify-content:center}
+.q{display:flex;align-items:center;gap:8px}
+.q button{width:28px;height:28px;border-radius:50%;border:1px solid rgba(26,13,10,.2);font-weight:700}
+.mn-ok{color:#2b5c4e;font-weight:600;text-align:center}
+.mn-side .err{color:#a33}
+@media (max-width:900px){.mn-grid{grid-template-columns:1fr}.mn-side{position:static}}
+@media (max-width:600px){.mn-menu{padding:12px}.mn-tabs button{padding:10px 6px;font-size:14px}.mn-it{padding:13px 14px;font-size:15.5px}.reel.r2{border:0;outline:0}}
+.feat input,.feat select,.feat label{min-width:0}
